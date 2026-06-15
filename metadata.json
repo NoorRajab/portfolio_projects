@@ -1,0 +1,6 @@
+{
+  "name": "UPARS Merits & Rewards",
+  "description": "A dynamic student merits calculation, point allocation, and rewards redemption system with tiered rankings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
